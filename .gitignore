@@ -1,0 +1,10 @@
+# Docker
+*.log
+*.tmp
+*.bak
+
+# Containers
+site-container
+
+# System files
+.DS_Store
